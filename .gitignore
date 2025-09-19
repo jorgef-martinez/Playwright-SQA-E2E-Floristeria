@@ -1,0 +1,13 @@
+# Entorno Virtual
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Playwright & Pytest Artifacts
+videos/
+traces/
+screenshots/
+reports/
+.pytest_cache/
